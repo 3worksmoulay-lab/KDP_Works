@@ -8,7 +8,11 @@
     "icon": "fa-solid fa-feather-pointed",
     "amazonCtaText": "Amazon Store",
     "amazonCtaUrl": "https://www.amazon.com/Moulay-Bukayrat/e/B0GVWL4PLJ/allbooks",
-    "amazonCtaIcon": "fa-brands fa-amazon"
+    "amazonCtaIcon": "fa-brands fa-amazon",
+    "backToCatalogText": "Catalog",
+    "backToCatalogIcon": "fa-solid fa-arrow-left",
+    "mobileMenuLabel": "Toggle Menu",
+    "mobileMenuIcon": "fa-solid fa-bars"
   },
   "nav": [
     { "label": "Featured", "href": "#featured" },
@@ -27,6 +31,7 @@
       { "icon": "fa-solid fa-book-bookmark", "label": "Hardcover" }
     ],
     "primaryCtaText": "Explore Catalog",
+    "primaryCtaIcon": "fa-solid fa-arrow-right",
     "primaryCtaUrl": "#catalog",
     "secondaryCtaText": "About the Author",
     "secondaryCtaUrl": "#about-author"
@@ -34,16 +39,19 @@
   "featuredCard": {
     "coverUrl": "../assets/lion_and_mouse_cover.jpg",
     "coverAlt": "The Silent Meridian book cover",
+    "ratingIcon": "fa-solid fa-star",
     "ratingText": "4.8 ★ (342 reviews)",
     "title": "The Silent Meridian",
     "synopsis": "A chartmaker uncovers a vanished expedition log along the North Atlantic coast.",
     "ctaText": "View Edition Details",
+    "ctaIcon": "fa-solid fa-book-open",
     "ctaUrl": "book-detail.html?id=silent-meridian"
   },
   "catalog": {
     "eyebrow": "Reading Room",
     "title": "Published Titles",
     "description": "Filter across Kindle eBook, paperback, and hardcover editions or search by title and genre.",
+    "searchIcon": "fa-solid fa-magnifying-glass",
     "searchPlaceholder": "Search titles, genres...",
     "emptyMessage": "No books matched your current filter.",
     "filters": {
@@ -99,5 +107,15 @@
       { "label": "Formats", "href": "index.html#formats" },
       { "label": "Featured Book", "href": "book-detail.html?id=silent-meridian" }
     ]
+  },
+  "bookDetail": {
+    "notFoundText": "Book record not found.",
+    "selectEditionLabel": "Select Edition",
+    "sampleExcerptLabel": "Sample Excerpt",
+    "buyButtonText": "Buy on Amazon",
+    "buyButtonIcon": "fa-brands fa-amazon",
+    "identifierFallbackLabel": "Identifier",
+    "pagesLabel": "Pages",
+    "trimLabel": "Trim / Format"
   }
 }
