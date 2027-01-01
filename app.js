@@ -72,19 +72,28 @@ function applyStrings(strings) {
   renderFooterLinks(strings.footer?.links || []);
 }
 
+function resolveNavHref(href) {
+  if (!href) return '#';
+  const isDetailPage = Boolean(document.getElementById('bookDetailRoot'));
+  if (isDetailPage && href.startsWith('#')) {
+    return `index.html${href}`;
+  }
+  return href;
+}
+
 function renderNav(navItems) {
   const desktopNav = document.getElementById('desktopNav');
   const mobileMenu = document.getElementById('mobileMenu');
   if (!desktopNav && !mobileMenu) return;
 
   const html = navItems
-    .map((item) => `<a href="${item.href}" class="hover:text-amberpress-700 transition">${item.label}</a>`)
+    .map((item) => `<a href="${resolveNavHref(item.href)}" class="hover:text-amberpress-700 transition">${item.label}</a>`)
     .join('');
 
   if (desktopNav) desktopNav.innerHTML = html;
   if (mobileMenu) {
     mobileMenu.innerHTML = navItems
-      .map((item) => `<a href="${item.href}" class="block py-1.5 text-ink-800 hover:text-amberpress-700">${item.label}</a>`)
+      .map((item) => `<a href="${resolveNavHref(item.href)}" class="block py-1.5 text-ink-800 hover:text-amberpress-700">${item.label}</a>`)
       .join('');
   }
 }
@@ -280,9 +289,10 @@ function renderBookDetail() {
     .map(
       (key, idx) => `
       <button type="button" data-edition="${key}"
-        class="edition-tab px-4 py-2 rounded-lg text-sm font-medium border transition ${idx === 0
-          ? 'bg-ink-900 text-parchment-50 border-ink-900'
-          : 'bg-white text-ink-800 border-parchment-200 hover:bg-parchment-100'
+        class="edition-tab px-4 py-2 rounded-lg text-sm font-medium border transition ${
+          idx === 0
+            ? 'bg-ink-900 text-parchment-50 border-ink-900'
+            : 'bg-white text-ink-800 border-parchment-200 hover:bg-parchment-100'
         }">
         ${editions[key].label || key}
       </button>`
@@ -358,10 +368,11 @@ function renderBookDetail() {
       const key = btn.dataset.edition;
       document.querySelectorAll('.edition-tab').forEach((tab) => {
         const active = tab === btn;
-        tab.className = `edition-tab px-4 py-2 rounded-lg text-sm font-medium border transition ${active
-          ? 'bg-ink-900 text-parchment-50 border-ink-900'
-          : 'bg-white text-ink-800 border-parchment-200 hover:bg-parchment-100'
-          }`;
+        tab.className = `edition-tab px-4 py-2 rounded-lg text-sm font-medium border transition ${
+          active
+            ? 'bg-ink-900 text-parchment-50 border-ink-900'
+            : 'bg-white text-ink-800 border-parchment-200 hover:bg-parchment-100'
+        }`;
       });
       renderEditionPanel(key);
     });

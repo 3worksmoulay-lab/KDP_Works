@@ -1,14 +1,14 @@
 {
   "meta": {
-    "pageTitle": "Moulay Bukayrat — KDP Author Showcase",
-    "faviconUrl": "./assets/images/favicon.svg"
+    "pageTitle": "Julian Vance — KDP Author Showcase",
+    "faviconUrl": "assets/images/favicon.svg"
   },
   "brand": {
-    "name": "Moulay Bukayrat",
+    "name": "Julian Vance",
     "tagline": "Independent KDP Editions",
     "icon": "fa-solid fa-feather-pointed",
     "amazonCtaText": "Amazon Store",
-    "amazonCtaUrl": "https://www.amazon.com/Moulay-Bukayrat/e/B0GVWL4PLJ/allbooks",
+    "amazonCtaUrl": "https://www.amazon.com",
     "amazonCtaIcon": "fa-brands fa-amazon",
     "backToCatalogText": "Catalog",
     "backToCatalogIcon": "fa-solid fa-arrow-left",
@@ -16,22 +16,10 @@
     "mobileMenuIcon": "fa-solid fa-bars"
   },
   "nav": [
-    {
-      "label": "Featured",
-      "href": "#featured"
-    },
-    {
-      "label": "Catalog",
-      "href": "#catalog"
-    },
-    {
-      "label": "Formats",
-      "href": "#formats"
-    },
-    {
-      "label": "Author",
-      "href": "#about-author"
-    }
+    { "label": "Featured", "href": "#featured" },
+    { "label": "Catalog", "href": "#catalog" },
+    { "label": "Formats", "href": "#formats" },
+    { "label": "Author", "href": "#about-author" }
   ],
   "hero": {
     "badgeText": "Independent KDP Editions",
@@ -39,18 +27,9 @@
     "headlineHtml": "Stories Crafted for <span class=\"italic text-amberpress-700\">Late-Night</span> Readers.",
     "description": "Atmospheric mysteries and historical fiction available in Kindle eBook, trade paperback, and hardcover editions.",
     "formatBadges": [
-      {
-        "icon": "fa-solid fa-tablet-screen-button",
-        "label": "Kindle eBook"
-      },
-      {
-        "icon": "fa-solid fa-book",
-        "label": "Paperback"
-      },
-      {
-        "icon": "fa-solid fa-book-bookmark",
-        "label": "Hardcover"
-      }
+      { "icon": "fa-solid fa-tablet-screen-button", "label": "Kindle eBook" },
+      { "icon": "fa-solid fa-book", "label": "Paperback" },
+      { "icon": "fa-solid fa-book-bookmark", "label": "Hardcover" }
     ],
     "primaryCtaText": "Explore Catalog",
     "primaryCtaIcon": "fa-solid fa-arrow-right",
@@ -59,15 +38,15 @@
     "secondaryCtaUrl": "#about-author"
   },
   "featuredCard": {
-    "coverUrl": "./assets/lion_and_mouse_cover.jpg",
-    "coverAlt": "The Lion and the Mouse book cover",
+    "coverUrl": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=800&q=80",
+    "coverAlt": "The Silent Meridian book cover",
     "ratingIcon": "fa-solid fa-star",
     "ratingText": "4.8 ★ (342 reviews)",
-    "title": "The Lion and the Mouse",
-    "synopsis": "A Story About Kindness and Friendship - الأسد والفأر — قصة عن اللطف والصداقة",
+    "title": "The Silent Meridian",
+    "synopsis": "A chartmaker uncovers a vanished expedition log along the North Atlantic coast.",
     "ctaText": "View Edition Details",
     "ctaIcon": "fa-solid fa-book-open",
-    "ctaUrl": "book-detail.html?id=lion-mouse"
+    "ctaUrl": "book-detail.html?id=silent-meridian"
   },
   "catalog": {
     "eyebrow": "Reading Room",
@@ -111,40 +90,23 @@
   },
   "author": {
     "eyebrow": "About the Author",
-    "name": "Moulay Bukayrat",
-    "bio": "Moulay Bukayrat is a renowned author of children's literature, known for his engaging storytelling and vibrant illustrations.",
-    "portraitUrl": "./assets/images/author.jpg",
-    "portraitAlt": "Portrait of author Moulay Bukayrat",
+    "name": "Julian Vance",
+    "bio": "Julian Vance writes maritime mysteries, archival thrillers, and character-driven historical fiction published independently through Amazon KDP.",
+    "portraitUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=80",
+    "portraitAlt": "Portrait of author Julian Vance",
     "links": [
-      {
-        "label": "Amazon Author Page",
-        "href": "https://www.amazon.com/Moulay-Bukayrat/e/B0GVWL4PLJ",
-        "icon": "fa-brands fa-amazon"
-      },
-      {
-        "label": "Goodreads",
-        "href": "https://www.goodreads.com",
-        "icon": "fa-solid fa-book-open-reader"
-      }
+      { "label": "Amazon Author Page", "href": "https://www.amazon.com/author", "icon": "fa-brands fa-amazon" },
+      { "label": "Goodreads", "href": "https://www.goodreads.com", "icon": "fa-solid fa-book-open-reader" }
     ]
   },
   "footer": {
-    "brandName": "Moulay Bukayrat",
+    "brandName": "Julian Vance",
     "brandIcon": "fa-solid fa-feather-pointed",
-    "copyright": "© 2026 All rights reserved.",
+    "copyright": "© 2027 All rights reserved.",
     "links": [
-      {
-        "label": "Catalog",
-        "href": "index.html#catalog"
-      },
-      {
-        "label": "Formats",
-        "href": "index.html#formats"
-      },
-      {
-        "label": "Featured Book",
-        "href": "book-detail.html?id=lion-mouse"
-      }
+      { "label": "Catalog", "href": "index.html#catalog" },
+      { "label": "Formats", "href": "index.html#formats" },
+      { "label": "Featured Book", "href": "book-detail.html?id=silent-meridian" }
     ]
   },
   "bookDetail": {
