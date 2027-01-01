@@ -1,13 +1,13 @@
 {
   "meta": {
-    "pageTitle": "Julian Vance — KDP Author Showcase"
+    "pageTitle": "Moulay Bukayrat — KDP Author Showcase"
   },
   "brand": {
-    "name": "Julian Vance",
+    "name": "Moulay Bukayrat",
     "tagline": "Independent KDP Editions",
     "icon": "fa-solid fa-feather-pointed",
     "amazonCtaText": "Amazon Store",
-    "amazonCtaUrl": "https://www.amazon.com",
+    "amazonCtaUrl": "https://www.amazon.com/Moulay-Bukayrat/e/B0GVWL4PLJ/ref=dp_byline_cont_ebooks_1",
     "amazonCtaIcon": "fa-brands fa-amazon"
   },
   "nav": [
@@ -32,7 +32,7 @@
     "secondaryCtaUrl": "#about-author"
   },
   "featuredCard": {
-    "coverUrl": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=800&q=80",
+    "coverUrl": "../assets/lion_and_mouse_cover.jpg",
     "coverAlt": "The Silent Meridian book cover",
     "ratingText": "4.8 ★ (342 reviews)",
     "title": "The Silent Meridian",
