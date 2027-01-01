@@ -1,27 +1,27 @@
 const BOOKS_INVENTORY = [
   {
-    id: 'silent-meridian',
-    title: 'The Silent Meridian',
-    subtitle: 'A Maritime Historical Mystery',
+    id: 'lion-mouse',
+    title: 'The Lion and the Mouse — الأسد والفأر',
+    subtitle: 'A Story About Kindness and Friendship — قصة عن اللطف والصداقة',
     genre: 'Historical Fiction',
-    coverUrl: 'https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=800&q=80',
+    coverUrl: '../assets/lion_and_mouse_cover.jpg',
     formats: ['ebook', 'paperback', 'hardcover'],
     priceRange: '$4.99 – $21.99',
     rating: '4.8',
     reviews: 342,
     badge: 'Bestseller',
-    synopsis: 'When hydrographer Clara Reid inherits a sealed brass chronometer and a water-stained logbook from the 1894 Erebus Sound survey, every bearing points to a harbor that no longer appears on Admiralty charts.',
-    detailUrl: 'book-detail.html?id=silent-meridian',
-    sampleExcerpt: 'The ink had turned the color of dried kelp, yet the latitude line remained razor-sharp. Whoever had crossed out Cape Sable did not want the ship found—they wanted the inquiry closed before winter.',
+    synopsis: 'Discover the power of kindness in this beautiful bilingual edition.',
+    detailUrl: 'book-detail.html?id=lion-mouse',
+    sampleExcerpt: "In the heart of the golden savannah, a mighty Lion spares the life of a small, trembling Mouse. While the Lion laughs at the idea of a tiny creature ever helping a king, he soon learns that no act of kindness is ever wasted. When the Lion finds himself trapped in a hunter's net, it is the smallest friend who proves to be the greatest hero.",
     editions: {
       ebook: {
         label: 'Kindle eBook',
-        price: '$4.99',
+        price: '$3.99',
         identifierLabel: 'ASIN',
-        identifier: 'B0D9SILENT01',
+        identifier: 'B0GHLGLMD2',
         pageCount: 312,
         trimSize: 'Reflowable Kindle',
-        amazonUrl: 'https://www.amazon.com/dp/B0D9SILENT01'
+        amazonUrl: 'https://www.amazon.com/dp/B0GHLGLMD2'
       },
       paperback: {
         label: 'Paperback',
