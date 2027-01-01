@@ -1,6 +1,7 @@
 {
   "meta": {
-    "pageTitle": "Moulay Bukayrat — KDP Author Showcase"
+    "pageTitle": "Moulay Bukayrat — KDP Author Showcase",
+    "faviconUrl": "assets/images/favicon.svg"
   },
   "brand": {
     "name": "Moulay Bukayrat",
@@ -15,10 +16,22 @@
     "mobileMenuIcon": "fa-solid fa-bars"
   },
   "nav": [
-    { "label": "Featured", "href": "#featured" },
-    { "label": "Catalog", "href": "#catalog" },
-    { "label": "Formats", "href": "#formats" },
-    { "label": "Author", "href": "#about-author" }
+    {
+      "label": "Featured",
+      "href": "#featured"
+    },
+    {
+      "label": "Catalog",
+      "href": "#catalog"
+    },
+    {
+      "label": "Formats",
+      "href": "#formats"
+    },
+    {
+      "label": "Author",
+      "href": "#about-author"
+    }
   ],
   "hero": {
     "badgeText": "Independent KDP Editions",
@@ -26,9 +39,18 @@
     "headlineHtml": "Stories Crafted for <span class=\"italic text-amberpress-700\">Late-Night</span> Readers.",
     "description": "Atmospheric mysteries and historical fiction available in Kindle eBook, trade paperback, and hardcover editions.",
     "formatBadges": [
-      { "icon": "fa-solid fa-tablet-screen-button", "label": "Kindle eBook" },
-      { "icon": "fa-solid fa-book", "label": "Paperback" },
-      { "icon": "fa-solid fa-book-bookmark", "label": "Hardcover" }
+      {
+        "icon": "fa-solid fa-tablet-screen-button",
+        "label": "Kindle eBook"
+      },
+      {
+        "icon": "fa-solid fa-book",
+        "label": "Paperback"
+      },
+      {
+        "icon": "fa-solid fa-book-bookmark",
+        "label": "Hardcover"
+      }
     ],
     "primaryCtaText": "Explore Catalog",
     "primaryCtaIcon": "fa-solid fa-arrow-right",
@@ -94,8 +116,16 @@
     "portraitUrl": "../assets/images/author.jpg",
     "portraitAlt": "Portrait of author Moulay Bukayrat",
     "links": [
-      { "label": "Amazon Author Page", "href": "https://www.amazon.com/Moulay-Bukayrat/e/B0GVWL4PLJ", "icon": "fa-brands fa-amazon" },
-      { "label": "Goodreads", "href": "https://www.goodreads.com", "icon": "fa-solid fa-book-open-reader" }
+      {
+        "label": "Amazon Author Page",
+        "href": "https://www.amazon.com/Moulay-Bukayrat/e/B0GVWL4PLJ",
+        "icon": "fa-brands fa-amazon"
+      },
+      {
+        "label": "Goodreads",
+        "href": "https://www.goodreads.com",
+        "icon": "fa-solid fa-book-open-reader"
+      }
     ]
   },
   "footer": {
@@ -103,9 +133,18 @@
     "brandIcon": "fa-solid fa-feather-pointed",
     "copyright": "© 2026 All rights reserved.",
     "links": [
-      { "label": "Catalog", "href": "index.html#catalog" },
-      { "label": "Formats", "href": "index.html#formats" },
-      { "label": "Featured Book", "href": "book-detail.html?id=lion-mouse" }
+      {
+        "label": "Catalog",
+        "href": "index.html#catalog"
+      },
+      {
+        "label": "Formats",
+        "href": "index.html#formats"
+      },
+      {
+        "label": "Featured Book",
+        "href": "book-detail.html?id=lion-mouse"
+      }
     ]
   },
   "bookDetail": {
