@@ -17,6 +17,11 @@ function applyStrings(strings) {
     document.title = strings.meta.pageTitle;
   }
 
+  if (strings.meta?.faviconUrl) {
+    const faviconEl = document.getElementById('siteFavicon');
+    if (faviconEl) faviconEl.setAttribute('href', strings.meta.faviconUrl);
+  }
+
   document.querySelectorAll('[data-str]').forEach((el) => {
     const val = getByPath(strings, el.dataset.str);
     if (typeof val === 'string') el.textContent = val;
@@ -275,10 +280,9 @@ function renderBookDetail() {
     .map(
       (key, idx) => `
       <button type="button" data-edition="${key}"
-        class="edition-tab px-4 py-2 rounded-lg text-sm font-medium border transition ${
-          idx === 0
-            ? 'bg-ink-900 text-parchment-50 border-ink-900'
-            : 'bg-white text-ink-800 border-parchment-200 hover:bg-parchment-100'
+        class="edition-tab px-4 py-2 rounded-lg text-sm font-medium border transition ${idx === 0
+          ? 'bg-ink-900 text-parchment-50 border-ink-900'
+          : 'bg-white text-ink-800 border-parchment-200 hover:bg-parchment-100'
         }">
         ${editions[key].label || key}
       </button>`
@@ -354,11 +358,10 @@ function renderBookDetail() {
       const key = btn.dataset.edition;
       document.querySelectorAll('.edition-tab').forEach((tab) => {
         const active = tab === btn;
-        tab.className = `edition-tab px-4 py-2 rounded-lg text-sm font-medium border transition ${
-          active
-            ? 'bg-ink-900 text-parchment-50 border-ink-900'
-            : 'bg-white text-ink-800 border-parchment-200 hover:bg-parchment-100'
-        }`;
+        tab.className = `edition-tab px-4 py-2 rounded-lg text-sm font-medium border transition ${active
+          ? 'bg-ink-900 text-parchment-50 border-ink-900'
+          : 'bg-white text-ink-800 border-parchment-200 hover:bg-parchment-100'
+          }`;
       });
       renderEditionPanel(key);
     });
