@@ -37,7 +37,7 @@
     "secondaryCtaUrl": "#about-author"
   },
   "featuredCard": {
-    "coverUrl": "../assets/lion_and_mouse_cover.jpg",
+    "coverUrl": "./assets/lion_and_mouse_cover.jpg",
     "coverAlt": "The Silent Meridian book cover",
     "ratingIcon": "fa-solid fa-star",
     "ratingText": "4.8 ★ (342 reviews)",
