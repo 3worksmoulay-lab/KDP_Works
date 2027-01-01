@@ -38,14 +38,14 @@
   },
   "featuredCard": {
     "coverUrl": "./assets/lion_and_mouse_cover.jpg",
-    "coverAlt": "The Silent Meridian book cover",
+    "coverAlt": "The Lion and the Mouse book cover",
     "ratingIcon": "fa-solid fa-star",
     "ratingText": "4.8 ★ (342 reviews)",
-    "title": "The Silent Meridian",
-    "synopsis": "A chartmaker uncovers a vanished expedition log along the North Atlantic coast.",
+    "title": "The Lion and the Mouse",
+    "synopsis": "A Story About Kindness and Friendship - الأسد والفأر — قصة عن اللطف والصداقة",
     "ctaText": "View Edition Details",
     "ctaIcon": "fa-solid fa-book-open",
-    "ctaUrl": "book-detail.html?id=silent-meridian"
+    "ctaUrl": "book-detail.html?id=lion-mouse"
   },
   "catalog": {
     "eyebrow": "Reading Room",
@@ -89,23 +89,23 @@
   },
   "author": {
     "eyebrow": "About the Author",
-    "name": "Julian Vance",
-    "bio": "Julian Vance writes maritime mysteries, archival thrillers, and character-driven historical fiction published independently through Amazon KDP.",
-    "portraitUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=80",
-    "portraitAlt": "Portrait of author Julian Vance",
+    "name": "Moulay Bukayrat",
+    "bio": "Moulay Bukayrat is a renowned author of children's literature, known for his engaging storytelling and vibrant illustrations.",
+    "portraitUrl": "../assets/images/author.jpg",
+    "portraitAlt": "Portrait of author Moulay Bukayrat",
     "links": [
-      { "label": "Amazon Author Page", "href": "https://www.amazon.com/author", "icon": "fa-brands fa-amazon" },
+      { "label": "Amazon Author Page", "href": "https://www.amazon.com/Moulay-Bukayrat/e/B0GVWL4PLJ", "icon": "fa-brands fa-amazon" },
       { "label": "Goodreads", "href": "https://www.goodreads.com", "icon": "fa-solid fa-book-open-reader" }
     ]
   },
   "footer": {
-    "brandName": "Julian Vance",
+    "brandName": "Moulay Bukayrat",
     "brandIcon": "fa-solid fa-feather-pointed",
-    "copyright": "© 2027 All rights reserved.",
+    "copyright": "© 2026 All rights reserved.",
     "links": [
       { "label": "Catalog", "href": "index.html#catalog" },
       { "label": "Formats", "href": "index.html#formats" },
-      { "label": "Featured Book", "href": "book-detail.html?id=silent-meridian" }
+      { "label": "Featured Book", "href": "book-detail.html?id=lion-mouse" }
     ]
   },
   "bookDetail": {
