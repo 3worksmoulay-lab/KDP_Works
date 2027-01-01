@@ -22,5 +22,5 @@ kdp-author-site/
     └── images/
         ├── author.jpg      # Author bio portrait
         └── covers/         # High-res KDP book cover images
-            ├── silent-meridian.jpg
-            └── deep-focus-blueprint.jpg
+            ├── lion_and_mouse_cover.jpg
+            └── sample.jpg

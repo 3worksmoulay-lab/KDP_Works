@@ -44,18 +44,18 @@ const BOOKS_INVENTORY = [
     }
   },
   {
-    id: 'glass-lighthouse',
-    title: 'Keeper of the Glass Lighthouse',
+    id: 'isaac-newton',
+    title: 'Isaac Newton',
     subtitle: 'Letters From an Island Archive',
     genre: 'Literary Thriller',
-    coverUrl: 'https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=80',
+    coverUrl: '',
     formats: ['ebook', 'paperback'],
     priceRange: '$3.99 – $13.99',
     rating: '4.7',
     reviews: 198,
     badge: 'New Release',
     synopsis: 'An archivist cataloging decommissioned coastal beacons discovers a sequence of storm logs written six months after the station was officially abandoned.',
-    detailUrl: 'book-detail.html?id=glass-lighthouse',
+    detailUrl: 'book-detail.html?id=isaac-newton',
     sampleExcerpt: 'At 02:15 the lantern rotated once without power, casting a clean white arc across the breakwater before the rain swallowed the horizon.',
     editions: {
       ebook: {
