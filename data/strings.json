@@ -1,117 +1,103 @@
 {
   "meta": {
-    "pageTitle": "Julian Vance — Official Books & KDP Catalog"
+    "pageTitle": "Julian Vance — KDP Author Showcase"
   },
   "brand": {
-    "name": "Moulay Bukayrat",
-    "tagline": "Official Author Press",
+    "name": "Julian Vance",
+    "tagline": "Independent KDP Editions",
     "icon": "fa-solid fa-feather-pointed",
-    "amazonCtaText": "Follow on Amazon",
-    "amazonCtaUrl": "https://www.amazon.com/stores/author/B0GVWL4PLJ",
-    "amazonCtaIcon": "fa-brands fa-amazon text-amber-400"
+    "amazonCtaText": "Amazon Store",
+    "amazonCtaUrl": "https://www.amazon.com",
+    "amazonCtaIcon": "fa-brands fa-amazon"
   },
   "nav": [
-    { "label": "Featured Release", "href": "#featured" },
-    { "label": "Book Catalog", "href": "#catalog" },
-    { "label": "Editions & Formats", "href": "#formats" },
-    { "label": "About the Author", "href": "#about-author" }
+    { "label": "Featured", "href": "#featured" },
+    { "label": "Catalog", "href": "#catalog" },
+    { "label": "Formats", "href": "#formats" },
+    { "label": "Author", "href": "#about-author" }
   ],
   "hero": {
-    "badgeText": "New Release • Available in Kindle, Paperback & Hardcover",
-    "badgeIcon": "fa-solid fa-star",
-    "headlineHtml": "Stories & Practical Guides Crafted for <span class=\"text-amber-400 italic\">Curious Minds</span>",
-    "description": "Explore the complete independent publishing catalog of Julian Vance. Browse digital Kindle editions, Kindle Unlimited titles, and collectible print hardcovers with instant previews and direct store links.",
+    "badgeText": "Independent KDP Editions",
+    "badgeIcon": "fa-solid fa-award",
+    "headlineHtml": "Stories Crafted for <span class=\"italic text-amberpress-700\">Late-Night</span> Readers.",
+    "description": "Atmospheric mysteries and historical fiction available in Kindle eBook, trade paperback, and hardcover editions.",
     "formatBadges": [
-      { "icon": "fa-solid fa-tablet-screen-button text-sky-400", "label": "Kindle eBooks" },
-      { "icon": "fa-solid fa-book-open text-emerald-400", "label": "Print Paperbacks" },
-      { "icon": "fa-solid fa-book text-amber-400", "label": "Collector Hardcovers" }
+      { "icon": "fa-solid fa-tablet-screen-button", "label": "Kindle eBook" },
+      { "icon": "fa-solid fa-book", "label": "Paperback" },
+      { "icon": "fa-solid fa-book-bookmark", "label": "Hardcover" }
     ],
-    "primaryBtnText": "Browse Full Inventory",
-    "primaryBtnIcon": "fa-solid fa-arrow-down",
-    "secondaryBtnText": "View Featured Book",
-    "secondaryBtnIcon": "fa-solid fa-arrow-right",
-    "secondaryBtnUrl": "book-detail.html?id=silent-meridian"
+    "primaryCtaText": "Explore Catalog",
+    "primaryCtaUrl": "#catalog",
+    "secondaryCtaText": "About the Author",
+    "secondaryCtaUrl": "#about-author"
   },
   "featuredCard": {
-    "coverUrl": "https://unsplash.com",
-    "coverAlt": "The Silent Meridian Book Cover",
-    "ratingText": "(4.8 • 340+ Ratings)",
+    "coverUrl": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=800&q=80",
+    "coverAlt": "The Silent Meridian book cover",
+    "ratingText": "4.8 ★ (342 reviews)",
     "title": "The Silent Meridian",
-    "synopsis": "An atmospheric historical mystery spanning maritime archives and forgotten coastlines.",
-    "ctaText": "Inspect Editions & Synopsis",
+    "synopsis": "A chartmaker uncovers a vanished expedition log along the North Atlantic coast.",
+    "ctaText": "View Edition Details",
     "ctaUrl": "book-detail.html?id=silent-meridian"
   },
   "catalog": {
-    "eyebrow": "Complete Bibliography",
-    "title": "Available Titles & Editions",
-    "description": "Select any book to view full chapter previews, ISBN details, and Kindle or Print purchase options.",
-    "searchPlaceholder": "Search title or genre...",
-    "emptyMessage": "No books matched your filter or search.",
+    "eyebrow": "Reading Room",
+    "title": "Published Titles",
+    "description": "Filter across Kindle eBook, paperback, and hardcover editions or search by title and genre.",
+    "searchPlaceholder": "Search titles, genres...",
+    "emptyMessage": "No books matched your current filter.",
     "filters": {
-      "all": "All Titles",
+      "all": "All Editions",
       "ebook": "Kindle eBook",
       "paperback": "Paperback",
       "hardcover": "Hardcover"
     },
     "cardLabels": {
-      "editionsFrom": "Editions From",
-      "detailsBtn": "Book Details"
+      "viewDetails": "View Details",
+      "reviewsSuffix": "reviews"
     }
   },
   "formats": {
-    "eyebrow": "Reading Options",
-    "title": "Choose How You Read",
-    "description": "Every title in the catalog is formatted specifically for its medium through Kindle Direct Publishing.",
+    "eyebrow": "Print & Digital Craft",
+    "title": "Designed for Every Shelf",
+    "description": "Every edition is formatted for crisp typography—whether on an E-Ink screen or in archival print.",
     "items": [
       {
         "icon": "fa-solid fa-tablet-screen-button",
-        "iconClass": "bg-sky-100 text-sky-600",
-        "title": "Kindle Digital Editions",
-        "description": "Instant global delivery with reflowable typography, interactive table of contents, and Kindle Unlimited eligibility on select titles."
+        "title": "Kindle Digital",
+        "description": "Reflowable chapters, calibrated footnotes, and instant Whispersync across Kindle devices."
       },
       {
         "icon": "fa-solid fa-book-open",
-        "iconClass": "bg-emerald-100 text-emerald-600",
-        "title": "Standard Print Paperbacks",
-        "description": "Printed on demand with glare-free cream or crisp white interior paper and matte-finish covers for everyday reading and note-taking."
+        "title": "Standard Print Paperback",
+        "description": "Cream interior stock, generous margins, and durable matte covers printed on demand."
       },
       {
-        "icon": "fa-solid fa-book",
-        "iconClass": "bg-amber-100 text-amberpress-600",
-        "title": "Case Laminate Hardcovers",
-        "description": "Durable library-grade binding built for permanent bookshelves, gift editions, and illustrated reference volumes."
+        "icon": "fa-solid fa-book-bookmark",
+        "title": "Case Laminate Hardcover",
+        "description": "Collector-grade cloth-inspired case laminate binding built for libraries and gifting."
       }
     ]
   },
   "author": {
     "eyebrow": "About the Author",
     "name": "Julian Vance",
-    "bio": "Julian Vance is an independent author of historical fiction, practical productivity handbooks, and illustrated field guides. Publishing directly via Amazon KDP, his work reaches readers worldwide in both digital and print formats.",
-    "portraitUrl": "https://unsplash.com",
-    "portraitAlt": "Julian Vance Portrait",
+    "bio": "Julian Vance writes maritime mysteries, archival thrillers, and character-driven historical fiction published independently through Amazon KDP.",
+    "portraitUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=80",
+    "portraitAlt": "Portrait of author Julian Vance",
     "links": [
-      {
-        "label": "Amazon Author Page",
-        "url": "https://amazon.com",
-        "icon": "fa-brands fa-amazon text-amber-400",
-        "btnClass": "bg-ink-900 hover:bg-ink-800 text-white"
-      },
-      {
-        "label": "Goodreads Profile",
-        "url": "https://goodreads.com",
-        "icon": "fa-brands fa-goodreads text-amberpress-700",
-        "btnClass": "bg-parchment-100 hover:bg-parchment-200 text-ink-900"
-      }
+      { "label": "Amazon Author Page", "href": "https://www.amazon.com/author", "icon": "fa-brands fa-amazon" },
+      { "label": "Goodreads", "href": "https://www.goodreads.com", "icon": "fa-solid fa-book-open-reader" }
     ]
   },
   "footer": {
-    "brandName": "Julian Vance Books",
-    "brandIcon": "fa-solid fa-feather-pointed text-amber-400",
-    "copyright": "© 2026 Julian Vance. All rights reserved. Distributed via Amazon Kindle Direct Publishing.",
+    "brandName": "Julian Vance",
+    "brandIcon": "fa-solid fa-feather-pointed",
+    "copyright": "© 2027 All rights reserved.",
     "links": [
-      { "label": "Top", "href": "#featured" },
-      { "label": "Catalog", "href": "#catalog" },
-      { "label": "Author", "href": "#about-author" }
+      { "label": "Catalog", "href": "index.html#catalog" },
+      { "label": "Formats", "href": "index.html#formats" },
+      { "label": "Featured Book", "href": "book-detail.html?id=silent-meridian" }
     ]
   }
 }
