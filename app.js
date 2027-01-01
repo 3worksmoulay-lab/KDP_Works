@@ -29,7 +29,10 @@ function applyStrings(strings) {
 
   document.querySelectorAll('[data-icon]').forEach((el) => {
     const val = getByPath(strings, el.dataset.icon);
-    if (typeof val === 'string') el.className = val;
+    if (typeof val === 'string') {
+      const preserved = Array.from(el.classList).filter((cls) => !cls.startsWith('fa-'));
+      el.className = [...preserved, ...val.trim().split(/\s+/)].join(' ');
+    }
   });
 
   document.querySelectorAll('[data-src]').forEach((el) => {
@@ -50,6 +53,11 @@ function applyStrings(strings) {
   document.querySelectorAll('[data-placeholder]').forEach((el) => {
     const val = getByPath(strings, el.dataset.placeholder);
     if (typeof val === 'string') el.setAttribute('placeholder', val);
+  });
+
+  document.querySelectorAll('[data-aria-label]').forEach((el) => {
+    const val = getByPath(strings, el.dataset.ariaLabel);
+    if (typeof val === 'string') el.setAttribute('aria-label', val);
   });
 
   renderNav(strings.nav || []);
@@ -157,8 +165,8 @@ function renderBooks(formatFilter = activeFormat, query = searchQuery) {
   }
 
   emptyMsg?.classList.add('hidden');
-  const viewDetailsLabel = siteStrings?.catalog?.cardLabels?.viewDetails || 'View Details';
-  const reviewsSuffix = siteStrings?.catalog?.cardLabels?.reviewsSuffix || 'reviews';
+  const viewDetailsLabel = siteStrings?.catalog?.cardLabels?.viewDetails || '';
+  const reviewsSuffix = siteStrings?.catalog?.cardLabels?.reviewsSuffix || '';
 
   grid.innerHTML = filtered
     .map((book) => {
@@ -177,7 +185,7 @@ function renderBooks(formatFilter = activeFormat, query = searchQuery) {
             <div class="space-y-2">
               <div class="flex items-center justify-between gap-2 text-xs">
                 <span class="font-semibold text-amberpress-700">${book.genre || ''}</span>
-                <span class="text-ink-700">${book.rating || '4.8'} ★ (${book.reviews || 0} ${reviewsSuffix})</span>
+                <span class="text-ink-700">${book.rating || ''} ★ (${book.reviews || 0} ${reviewsSuffix})</span>
               </div>
               <h3 class="font-serif text-xl font-bold text-ink-900">${book.title}</h3>
               ${book.subtitle ? `<p class="text-xs text-ink-700">${book.subtitle}</p>` : ''}
@@ -246,11 +254,12 @@ function renderBookDetail() {
   const detailRoot = document.getElementById('bookDetailRoot');
   if (!detailRoot) return;
 
+  const detailStrings = siteStrings?.bookDetail || {};
   const params = new URLSearchParams(window.location.search);
   const id = params.get('id');
   const book = inventory.find((b) => b.id === id) || inventory[0];
   if (!book) {
-    detailRoot.innerHTML = '<p class="text-center py-12 text-ink-700">Book record not found.</p>';
+    detailRoot.innerHTML = `<p class="text-center py-12 text-ink-700">${detailStrings.notFoundText || ''}</p>`;
     return;
   }
 
@@ -287,9 +296,9 @@ function renderBookDetail() {
       <div class="lg:col-span-8 space-y-6">
         <div class="space-y-2">
           <div class="flex flex-wrap items-center gap-2 text-xs font-semibold">
-            <span class="px-2.5 py-1 rounded-full bg-parchment-100 text-amberpress-700">${book.genre || 'Fiction'}</span>
+            <span class="px-2.5 py-1 rounded-full bg-parchment-100 text-amberpress-700">${book.genre || ''}</span>
             ${book.badge ? `<span class="px-2.5 py-1 rounded-full bg-ink-900 text-parchment-50">${book.badge}</span>` : ''}
-            <span class="text-ink-700">${book.rating || '4.8'} ★ (${book.reviews || 0} reviews)</span>
+            <span class="text-ink-700">${book.rating || ''} ★ (${book.reviews || 0} ${siteStrings?.catalog?.cardLabels?.reviewsSuffix || ''})</span>
           </div>
           <h1 class="font-serif text-3xl sm:text-5xl font-bold text-ink-900">${book.title}</h1>
           ${book.subtitle ? `<p class="text-lg text-ink-700 italic">${book.subtitle}</p>` : ''}
@@ -299,7 +308,7 @@ function renderBookDetail() {
 
         ${editionKeys.length ? `
           <div class="space-y-4 pt-2">
-            <p class="text-xs font-bold uppercase tracking-widest text-ink-700">Select Edition</p>
+            <p class="text-xs font-bold uppercase tracking-widest text-ink-700">${detailStrings.selectEditionLabel || ''}</p>
             <div id="editionTabs" class="flex flex-wrap gap-2">${tabsHtml}</div>
             <div id="editionPanel" class="rounded-2xl bg-white border border-parchment-200 p-5 space-y-4"></div>
           </div>
@@ -307,7 +316,7 @@ function renderBookDetail() {
 
         ${book.sampleExcerpt ? `
           <blockquote class="rounded-2xl bg-parchment-100 border-l-4 border-amberpress-600 p-6 space-y-2">
-            <p class="text-xs font-bold uppercase tracking-widest text-amberpress-700">Sample Excerpt</p>
+            <p class="text-xs font-bold uppercase tracking-widest text-amberpress-700">${detailStrings.sampleExcerptLabel || ''}</p>
             <p class="font-serif italic text-ink-900 leading-relaxed">"${book.sampleExcerpt}"</p>
           </blockquote>
         ` : ''}
@@ -325,15 +334,15 @@ function renderBookDetail() {
           <p class="text-sm font-semibold text-ink-900">${ed.label}</p>
           <p class="text-2xl font-bold text-amberpress-700">${ed.price || book.priceRange || ''}</p>
         </div>
-        <a href="${ed.amazonUrl || 'https://www.amazon.com'}" target="_blank" rel="noopener noreferrer"
+        <a href="${ed.amazonUrl || '#'}" target="_blank" rel="noopener noreferrer"
            class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-amberpress-600 text-white text-sm font-semibold hover:bg-amberpress-700 transition">
-          <i class="fa-brands fa-amazon"></i> Buy on Amazon
+          <i class="${detailStrings.buyButtonIcon || 'fa-brands fa-amazon'}"></i> ${detailStrings.buyButtonText || ''}
         </a>
       </div>
       <dl class="grid sm:grid-cols-3 gap-4 pt-3 border-t border-parchment-200 text-sm">
-        <div><dt class="text-ink-700/70 text-xs">${ed.identifierLabel || 'Identifier'}</dt><dd class="font-mono font-medium text-ink-900">${ed.identifier || '—'}</dd></div>
-        <div><dt class="text-ink-700/70 text-xs">Pages</dt><dd class="font-medium text-ink-900">${ed.pageCount || '—'}</dd></div>
-        <div><dt class="text-ink-700/70 text-xs">Trim / Format</dt><dd class="font-medium text-ink-900">${ed.trimSize || '—'}</dd></div>
+        <div><dt class="text-ink-700/70 text-xs">${ed.identifierLabel || detailStrings.identifierFallbackLabel || ''}</dt><dd class="font-mono font-medium text-ink-900">${ed.identifier || '—'}</dd></div>
+        <div><dt class="text-ink-700/70 text-xs">${detailStrings.pagesLabel || ''}</dt><dd class="font-medium text-ink-900">${ed.pageCount || '—'}</dd></div>
+        <div><dt class="text-ink-700/70 text-xs">${detailStrings.trimLabel || ''}</dt><dd class="font-medium text-ink-900">${ed.trimSize || '—'}</dd></div>
       </dl>`;
   };
 
@@ -358,13 +367,13 @@ function renderBookDetail() {
 
 async function loadStrings() {
   try {
-    const res = await fetch('data/strings.json', { cache: 'no-store' });
+    const res = await fetch(`data/strings.json?v=${Date.now()}`, { cache: 'no-store' });
     if (res.ok) {
       const data = await res.json();
       applyStrings(data);
     }
   } catch (err) {
-    console.warn('Could not load data/strings.json, using fallback DOM defaults.', err);
+    console.warn('Could not load data/strings.json.', err);
   }
 }
 
