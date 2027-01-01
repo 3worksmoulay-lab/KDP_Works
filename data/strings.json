@@ -1,0 +1,117 @@
+{
+  "meta": {
+    "pageTitle": "Julian Vance — Official Books & KDP Catalog"
+  },
+  "brand": {
+    "name": "Moulay Bukayrat",
+    "tagline": "Official Author Press",
+    "icon": "fa-solid fa-feather-pointed",
+    "amazonCtaText": "Follow on Amazon",
+    "amazonCtaUrl": "https://www.amazon.com/stores/author/B0GVWL4PLJ",
+    "amazonCtaIcon": "fa-brands fa-amazon text-amber-400"
+  },
+  "nav": [
+    { "label": "Featured Release", "href": "#featured" },
+    { "label": "Book Catalog", "href": "#catalog" },
+    { "label": "Editions & Formats", "href": "#formats" },
+    { "label": "About the Author", "href": "#about-author" }
+  ],
+  "hero": {
+    "badgeText": "New Release • Available in Kindle, Paperback & Hardcover",
+    "badgeIcon": "fa-solid fa-star",
+    "headlineHtml": "Stories & Practical Guides Crafted for <span class=\"text-amber-400 italic\">Curious Minds</span>",
+    "description": "Explore the complete independent publishing catalog of Julian Vance. Browse digital Kindle editions, Kindle Unlimited titles, and collectible print hardcovers with instant previews and direct store links.",
+    "formatBadges": [
+      { "icon": "fa-solid fa-tablet-screen-button text-sky-400", "label": "Kindle eBooks" },
+      { "icon": "fa-solid fa-book-open text-emerald-400", "label": "Print Paperbacks" },
+      { "icon": "fa-solid fa-book text-amber-400", "label": "Collector Hardcovers" }
+    ],
+    "primaryBtnText": "Browse Full Inventory",
+    "primaryBtnIcon": "fa-solid fa-arrow-down",
+    "secondaryBtnText": "View Featured Book",
+    "secondaryBtnIcon": "fa-solid fa-arrow-right",
+    "secondaryBtnUrl": "book-detail.html?id=silent-meridian"
+  },
+  "featuredCard": {
+    "coverUrl": "https://unsplash.com",
+    "coverAlt": "The Silent Meridian Book Cover",
+    "ratingText": "(4.8 • 340+ Ratings)",
+    "title": "The Silent Meridian",
+    "synopsis": "An atmospheric historical mystery spanning maritime archives and forgotten coastlines.",
+    "ctaText": "Inspect Editions & Synopsis",
+    "ctaUrl": "book-detail.html?id=silent-meridian"
+  },
+  "catalog": {
+    "eyebrow": "Complete Bibliography",
+    "title": "Available Titles & Editions",
+    "description": "Select any book to view full chapter previews, ISBN details, and Kindle or Print purchase options.",
+    "searchPlaceholder": "Search title or genre...",
+    "emptyMessage": "No books matched your filter or search.",
+    "filters": {
+      "all": "All Titles",
+      "ebook": "Kindle eBook",
+      "paperback": "Paperback",
+      "hardcover": "Hardcover"
+    },
+    "cardLabels": {
+      "editionsFrom": "Editions From",
+      "detailsBtn": "Book Details"
+    }
+  },
+  "formats": {
+    "eyebrow": "Reading Options",
+    "title": "Choose How You Read",
+    "description": "Every title in the catalog is formatted specifically for its medium through Kindle Direct Publishing.",
+    "items": [
+      {
+        "icon": "fa-solid fa-tablet-screen-button",
+        "iconClass": "bg-sky-100 text-sky-600",
+        "title": "Kindle Digital Editions",
+        "description": "Instant global delivery with reflowable typography, interactive table of contents, and Kindle Unlimited eligibility on select titles."
+      },
+      {
+        "icon": "fa-solid fa-book-open",
+        "iconClass": "bg-emerald-100 text-emerald-600",
+        "title": "Standard Print Paperbacks",
+        "description": "Printed on demand with glare-free cream or crisp white interior paper and matte-finish covers for everyday reading and note-taking."
+      },
+      {
+        "icon": "fa-solid fa-book",
+        "iconClass": "bg-amber-100 text-amberpress-600",
+        "title": "Case Laminate Hardcovers",
+        "description": "Durable library-grade binding built for permanent bookshelves, gift editions, and illustrated reference volumes."
+      }
+    ]
+  },
+  "author": {
+    "eyebrow": "About the Author",
+    "name": "Julian Vance",
+    "bio": "Julian Vance is an independent author of historical fiction, practical productivity handbooks, and illustrated field guides. Publishing directly via Amazon KDP, his work reaches readers worldwide in both digital and print formats.",
+    "portraitUrl": "https://unsplash.com",
+    "portraitAlt": "Julian Vance Portrait",
+    "links": [
+      {
+        "label": "Amazon Author Page",
+        "url": "https://amazon.com",
+        "icon": "fa-brands fa-amazon text-amber-400",
+        "btnClass": "bg-ink-900 hover:bg-ink-800 text-white"
+      },
+      {
+        "label": "Goodreads Profile",
+        "url": "https://goodreads.com",
+        "icon": "fa-brands fa-goodreads text-amberpress-700",
+        "btnClass": "bg-parchment-100 hover:bg-parchment-200 text-ink-900"
+      }
+    ]
+  },
+  "footer": {
+    "brandName": "Julian Vance Books",
+    "brandIcon": "fa-solid fa-feather-pointed text-amber-400",
+    "copyright": "© 2026 Julian Vance. All rights reserved. Distributed via Amazon Kindle Direct Publishing.",
+    "links": [
+      { "label": "Top", "href": "#featured" },
+      { "label": "Catalog", "href": "#catalog" },
+      { "label": "Author", "href": "#about-author" }
+    ]
+  }
+}
