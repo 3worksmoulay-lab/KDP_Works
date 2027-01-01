@@ -48,7 +48,7 @@ const BOOKS_INVENTORY = [
     title: 'The Story of Isaac Newton — قصة إسحاق نيوتن',
     subtitle: 'A Tale of Discovery and Curiosity — حكاية الاكتشاف والفضول',
     genre: 'Literature & Fiction',
-    coverUrl: '../assets/isaac_newton_cover.jpg',
+    coverUrl: './assets/isaac_newton_cover.jpg',
     formats: ['ebook', 'paperback'],
     priceRange: '$3.99 – $13.99',
     rating: '4.7',
