@@ -1,7 +1,7 @@
 {
   "meta": {
     "pageTitle": "Moulay Bukayrat — KDP Author Showcase",
-    "faviconUrl": "../assets/images/favicon.svg"
+    "faviconUrl": "./assets/images/favicon.svg"
   },
   "brand": {
     "name": "Moulay Bukayrat",
@@ -113,7 +113,7 @@
     "eyebrow": "About the Author",
     "name": "Moulay Bukayrat",
     "bio": "Moulay Bukayrat is a renowned author of children's literature, known for his engaging storytelling and vibrant illustrations.",
-    "portraitUrl": "../assets/images/author.jpg",
+    "portraitUrl": "./assets/images/author.jpg",
     "portraitAlt": "Portrait of author Moulay Bukayrat",
     "links": [
       {
